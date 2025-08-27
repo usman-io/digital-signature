@@ -1,0 +1,100 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* General layout */
+.layout {
+  min-height: 100vh;
+}
+
+/* Header */
+.header {
+  background: #001529;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.header-title {
+  color: #fff;
+  margin: 0;
+}
+
+/* Content */
+.content {
+  padding: 50px;
+}
+
+.center {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.logo {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+/* Configurator */
+.configurator {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.config-card {
+  width: 300px;
+}
+
+.selection-card {
+  text-align: center;
+  padding: 20px;
+}
+
+.selection-image {
+  width: 120px;
+  margin-top: 10px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
